@@ -14,7 +14,7 @@
     "desktop": "tauri"
   },
   "dependencies": {
-    "@tauri-apps/api": "2.12.5",
+    "@tauri-apps/api": "2.13.0",
     "@tauri-apps/plugin-dialog": "2.8.4",
     "@whiskeysockets/baileys": "7.0.0-rc14",
     "lucide-react": "1.80.0",
